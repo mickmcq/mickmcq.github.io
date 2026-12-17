@@ -13,6 +13,7 @@ These are the courses I teach at the University of Texas at Austin:
 - [I320U, App Prototyping Studio](appProtoStudio.html)
 - [I320U, Information and Interaction Design](infointeractdsgn.html)
 - [I306, Statistics for Informatics](stats.html)
+- [INF385T, Human-Centered Generative AI](humancentered.html)
 - [INF385T, Prompt Engineering](promptEngr.html)
 - [INF385T, UX Prototyping](uxproto.html)
 - [INFW385M, Database Management](db.html)
