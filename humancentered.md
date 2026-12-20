@@ -1,5 +1,5 @@
 ---
-title: I385%, Human-Centered Generative AI
+title: I385T, Human-Centered Generative AI
 layout: default
 rank: 2
 icon: fa-edit
